@@ -1,0 +1,15 @@
+{
+  "name": "Airline-heavy (synthetic)",
+  "holdings": {
+    "SBA": 9687.7071,
+    "MDA": 6307.3973,
+    "CNS": 5802.7798,
+    "BRD": 4688.3996,
+    "NRG": 1549.698
+  },
+  "constraints": {
+    "do_not_sell": [
+      "SBA"
+    ]
+  }
+}

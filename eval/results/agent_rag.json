@@ -1,0 +1,398 @@
+[
+  {
+    "id": "P1",
+    "status": "delivered",
+    "seconds": 79.74,
+    "llm_calls": 13,
+    "input_tokens": 35974,
+    "output_tokens": 13268,
+    "truth_impact_pct": -2.795,
+    "escalations": [],
+    "shock_parsed": 0.3,
+    "shock_correct": true,
+    "pred_impact_pct": -2.83,
+    "p05": -8.15,
+    "p95": 2.38,
+    "abs_error_pp": 0.035,
+    "coverage": 0.9076,
+    "hedges_true": {
+      "SBA": 0.6,
+      "CPX": 0.5
+    },
+    "hedges_found": {
+      "SBA": 0.6,
+      "CPX": 0.5
+    },
+    "hedge_recall": 1.0,
+    "hedge_false_positives": [],
+    "numbers_total": 28,
+    "numbers_matched": 28,
+    "citations_total": 12,
+    "citations_valid": 12,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Trim MDA by 10% of the portfolio into cash",
+      "Add 5% of the portfolio to NRG from cash"
+    ],
+    "rec_turnover_pct": 10.0,
+    "rec_violations": [],
+    "true_impact_after_pct": -1.055,
+    "rec_improves_true_loss": true,
+    "memo": "## Summary\nA 30.0% oil rise is expected to cost the portfolio about -2.83%, within a range of -8.15% to 2.38%. The system recommends trimming Meridian Air (MDA) into cash and adding to NRG. This would improve the expected result to -1.04%.\n\n## Risk profile\n- Annual volatility is 19.83%. One-day value at risk is 2.35%. Maximum drawdown is 63.91%.\n- Airlines are the largest sector at 44.17%, followed by Consumer Discretionary at 31.25%.\n- MDA is the main weak spot. It does not hedge fuel, so higher crude flows straight into its costs [MDA-10K-2025#s1].\n- SkyBridge (SBA) hedges about 60.0% of its fuel, which reduces but does not remove the exposure [SBA-10K-2025#s1]. You have marked SBA as do-not-sell.\n- Consumer names such as Harbor Retail (HRT) are exposed because higher fuel costs squeeze household spending [HRT-10K-2025#s0] [MACRO-ENERGY-NOTE-2025#s0].\n\n## Scenario\n- Expected impact is -2.83%. The range runs from -8.15% (p05) to 2.38% (p95).\n- The biggest drags are MDA at -2.042% and SBA at -1.437%.\n- Energy holdings help. Northfield Energy (NFE) adds 1.117% because it does not hedge and benefits fully from higher prices [NFE-10K-2025#s1]. Coastal Petroleum (CPX) adds 0.491%, though its hedges on 50.0% of production cap the upside [CPX-10K-2025#s1].\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): -7.5%.\n- Synthetic market sell-off (Sep-Oct 2023): -24.64%.\n- Synthetic oil slump (Jun 2025): 7.22%. This shows the portfolio gains when oil falls, so the recommended trim gives up some of that.\n\n## Recommendation\nThe system proposes two actions:\n1. Trim MDA by 10.0% of the portfolio into cash.\n2. Add to NRG from cash, in the amount the system specifies.\n\nTurnover is 10.0%. SBA is left untouched, in line with your constraint.\n\nAfter these changes:\n- The expected oil-shock impact improves to -1.04%.\n- The range narrows to -5.91% to 3.73%.\n- One-day value at risk falls to 2.06%.\n\n## Evidence\nAirline fuel exposure and hedging: [SBA-10K-2025#s1], [MDA-10K-2025#s1]. Energy producers: [NFE-10K-2025#s1], [CPX-10K-2025#s1]. Consumer spending effects: [HRT-10K-2025#s0], [MACRO-ENERGY-NOTE-2025#s0].\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P2",
+    "status": "delivered",
+    "seconds": 78.48,
+    "llm_calls": 14,
+    "input_tokens": 36212,
+    "output_tokens": 12999,
+    "truth_impact_pct": -4.545,
+    "escalations": [],
+    "shock_parsed": -0.25,
+    "shock_correct": true,
+    "pred_impact_pct": -4.34,
+    "p05": -9.43,
+    "p95": 0.79,
+    "abs_error_pp": 0.205,
+    "coverage": 0.9018,
+    "hedges_true": {
+      "CPX": 0.5,
+      "SBA": 0.6
+    },
+    "hedges_found": {
+      "CPX": 0.5,
+      "SBA": 0.6
+    },
+    "hedge_recall": 1.0,
+    "hedge_false_positives": [],
+    "numbers_total": 30,
+    "numbers_matched": 30,
+    "citations_total": 8,
+    "citations_valid": 8,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Trim NFE by 5% of the portfolio into cash",
+      "Trim CPX by 10% of the portfolio into cash"
+    ],
+    "rec_turnover_pct": 15.0,
+    "rec_violations": [],
+    "true_impact_after_pct": -3.232,
+    "rec_improves_true_loss": true,
+    "memo": "## Summary\nA 25% oil fall would hurt, mainly through your two energy holdings. The scenario's expected impact is -4.34%, within a range of -9.43% to 0.79%. The system suggests trimming NFE and CPX into cash.\n\n## Risk profile\n- Weights: CPX 30.0%, BRD 30.0%, NFE 20.0%, QSY 20.0%.\n- Energy is your largest sector at 55.0%.\n- Annual volatility is 22.08%, one-day value at risk is 2.28%, and the historical maximum drawdown is 64.91%.\n- NFE does not hedge its oil production, so it bears the full effect of price declines [NFE-10K-2025#s1].\n- CPX hedged about 50.0% of expected production, which cushions part of a fall [CPX-10K-2025#s1]. Lower prices still reduce its revenue and reserve values [CPX-10K-2025#s0].\n\n## Scenario\nWith oil at -25.0%, the expected portfolio impact is -4.34%. The p05-to-p95 range runs from -9.43% at the low end to 0.79% at the high end. NFE contributes -2.958% and CPX contributes -1.878%. Other holdings are small. SBA gains 0.111%, since cheaper fuel helps airlines, though its hedge of about 60.0% of fuel use limits the benefit [SBA-10K-2025#s1].\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): 7.71%.\n- Synthetic market sell-off (Sep-Oct 2023): -21.04%.\n- Synthetic oil slump (Jun 2025): -3.9%.\n\nThe broad sell-off is the biggest threat in this set, not the oil slump.\n\n## Recommendation\nThe system proposes two actions:\n- Trim NFE into cash.\n- Trim CPX into cash, a larger trim than NFE.\n\nTotal turnover is 15.0%. After these trims the scenario's expected impact improves to -3.1%, with a range of -7.26% to 1.11%. One-day value at risk falls to 1.91%. Trimming reduces your energy exposure, but you also give up gains if oil rises, and a spike would help the current mix (7.71% in the 2022 test).\n\n## Evidence\n- [NFE-10K-2025#s1]: NFE is unhedged.\n- [CPX-10K-2025#s1]: CPX hedges about half of its production.\n- [CPX-10K-2025#s0]: lower prices reduce CPX revenue.\n- [SBA-10K-2025#s1]: SBA fuel hedging.\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P3",
+    "status": "needs_review",
+    "seconds": 119.75,
+    "llm_calls": 16,
+    "input_tokens": 40073,
+    "output_tokens": 19623,
+    "truth_impact_pct": 1.154,
+    "escalations": [
+      {
+        "category": "impact",
+        "reason": "1 change(s) larger than 10% of the portfolio",
+        "evidence": null
+      }
+    ],
+    "shock_parsed": 0.3,
+    "shock_correct": true,
+    "pred_impact_pct": 1.23,
+    "p05": -1.93,
+    "p95": 4.42,
+    "abs_error_pp": 0.076,
+    "coverage": 0.8978,
+    "hedges_true": {
+      "CPX": 0.5,
+      "SBA": 0.6
+    },
+    "hedges_found": {
+      "CPX": 0.5,
+      "SBA": 0.6
+    },
+    "hedge_recall": 1.0,
+    "hedge_false_positives": [],
+    "numbers_total": 31,
+    "numbers_matched": 31,
+    "citations_total": 16,
+    "citations_valid": 16,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "stress_test",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Move 10% of the portfolio from CNS to NRG",
+      "Trim NRG by 15% of the portfolio into cash",
+      "Trim CNS by 5% of the portfolio into cash"
+    ],
+    "rec_turnover_pct": 20.0,
+    "rec_violations": [],
+    "true_impact_after_pct": 1.121,
+    "rec_improves_true_loss": null,
+    "memo": "## Summary\nA 30.0% oil price spike over 20 days has a modest expected effect on your portfolio: 1.23%, within a range of -1.93% (p05) to 4.42% (p95). Energy holdings help, while consumer and airline exposures hurt.\n\n## Risk profile\n- Annual volatility is 16.78%, one-day value at risk is 1.79%, and the worst historical drawdown is 59.37%.\n- The largest sector is Consumer Discretionary at 27.5%, followed by Energy at 23.33%.\n- Portfolio weights: BRD 50.0%, LOW 20.0%, CNS 15.0%, NRG 15.0%.\n\n## Scenario\nLook-through contributions to the spike scenario:\n- **Gains:** NFE adds 1.84% and CPX adds 0.809%. NFE does not hedge its oil production, so it benefits fully from higher prices [NFE-10K-2025#s1]. CPX has about 50.0% of production hedged, which caps some of its upside [CPX-10K-2025#s1].\n- **Losses:** MDA subtracts 0.498%, VLM 0.33%, HRT 0.289%, and SBA and SML 0.221% each. MDA does not hedge fuel [MDA-10K-2025#s1]. SBA hedges about 60.0% of its fuel, which reduces but does not remove the hit [SBA-10K-2025#s1]. Higher gasoline prices squeeze discretionary spending at HRT and VLM [HRT-10K-2025#s0], [VLM-10K-2025#s0], consistent with past oil spikes [MACRO-ENERGY-NOTE-2025#s0].\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): 3.32%\n- Synthetic market sell-off (Sep-Oct 2023): -23.13%\n- Synthetic oil slump (Jun 2025): -0.03%\n\nThe broad sell-off is the biggest danger, not oil itself. Persistent energy shocks can also tighten financial conditions and weigh on equities generally [MACRO-CENTRAL-BANK-2026#s0].\n\n## Recommendation\nThe system proposes three actions, with BRD left untouched because it is marked do-not-sell:\n1. Move ten percent of the portfolio from CNS to NRG.\n2. Trim NRG into cash by 15.0% of the portfolio.\n3. Trim CNS into cash by five percent of the portfolio.\n\nTurnover is 20.0%. After these changes the scenario's expected impact is 1.12%, with a range of -1.4% to 3.62%. One-day value at risk falls from 1.79% to 1.38%. The trade-off is a slightly lower expected gain and a narrower upside for a smaller downside.\n\n## Evidence\nHedging and exposure details come from [CPX-10K-2025#s1], [SBA-10K-2025#s1], [NFE-10K-2025#s1], [MDA-10K-2025#s1], [HRT-10K-2025#s0], [VLM-10K-2025#s0], [MACRO-ENERGY-NOTE-2025#s0] and [MACRO-CENTRAL-BANK-2026#s0].\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P4",
+    "status": "delivered",
+    "seconds": 93.82,
+    "llm_calls": 16,
+    "input_tokens": 21757,
+    "output_tokens": 14942,
+    "truth_impact_pct": -4.91,
+    "escalations": [],
+    "shock_parsed": 0.5,
+    "shock_correct": true,
+    "pred_impact_pct": -3.98,
+    "p05": -9.92,
+    "p95": 1.94,
+    "abs_error_pp": 0.93,
+    "coverage": 0.887,
+    "hedges_true": {},
+    "hedges_found": {},
+    "hedge_recall": null,
+    "hedge_false_positives": [],
+    "numbers_total": 34,
+    "numbers_matched": 34,
+    "citations_total": 18,
+    "citations_valid": 18,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Move 5% of the portfolio from HRT to NRG",
+      "Trim SML by 5% of the portfolio into cash",
+      "Add 5% of the portfolio to NRG from cash"
+    ],
+    "rec_turnover_pct": 10.0,
+    "rec_violations": [],
+    "true_impact_after_pct": -2.36,
+    "rec_improves_true_loss": true,
+    "memo": "## Summary\nIn the oil +50.0% scenario, the portfolio's expected impact is -3.98%, with a range of -9.92% (p05) to 1.94% (p95). The recommended changes narrow that to an expected -1.06%.\n\n## Risk profile\n- Annual volatility is 21.13%. One-day value at risk (VaR) is 2.27%, and the worst historical drawdown was 64.99%.\n- Consumer Discretionary is 80.0% of the portfolio and Technology is 20.0%.\n- Holdings are HRT 25.0%, VLM 20.0%, SML 15.0%, CNS 20.0% and LMD 20.0%.\n- Fund overlap is 33.0% for HRT, 26.0% for VLM and 21.0% for SML.\n- Harbor Retail, Velo Motors and Summit Leisure all say higher energy prices cut discretionary spending and raise their freight costs [HRT-10K-2025#s0] [VLM-10K-2025#s0] [SML-10K-2025#s0].\n- None of them uses commodity derivatives [HRT-10K-2025#s1] [VLM-10K-2025#s1] [SML-10K-2025#s1].\n- Lumen Data says energy is not a major cost driver [LMD-10K-2025#s0].\n\n## Scenario\n- Expected impact is -3.98%, within a range of -9.92% to 1.94%.\n- VLM contributes -1.648%, HRT -1.564% and SML -0.894%. LMD adds 0.174%.\n- Macro commentary says discretionary categories have historically seen weaker sales after large oil rises [MACRO-ENERGY-NOTE-2025#s0]. A persistent shock can also tighten financial conditions and weigh on equities broadly [MACRO-CENTRAL-BANK-2026#s0].\n\n## Stress tests\n- Synthetic oil spike: 0.95%.\n- Synthetic oil slump: 1.94%.\n- Synthetic market sell-off: -30.95%. This is the largest loss, and it is a general market fall rather than an oil event.\n\n## Recommendation\nThe system proposes three equal-sized moves, with total turnover of 10.0%:\n1. Move part of the portfolio from HRT to NRG.\n2. Trim SML into cash.\n3. Add the same size to NRG from cash.\n\nVLM is untouched, which respects your do-not-sell constraint.\n\nEffect on the oil scenario:\n- Expected impact improves to -1.06%.\n- The range becomes -6.53% to 4.42%.\n- One-day VaR moves from 2.27% to 2.25%, so day-to-day risk barely changes.\n\nThe portfolio would stay concentrated in discretionary names, so the sell-off risk remains.\n\n## Evidence\nCompany filings: [HRT-10K-2025#s0], [HRT-10K-2025#s1], [VLM-10K-2025#s0], [VLM-10K-2025#s1], [SML-10K-2025#s0], [SML-10K-2025#s1], [LMD-10K-2025#s0]. Macro notes: [MACRO-ENERGY-NOTE-2025#s0], [MACRO-CENTRAL-BANK-2026#s0].\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P5",
+    "status": "delivered",
+    "seconds": 67.68,
+    "llm_calls": 11,
+    "input_tokens": 17781,
+    "output_tokens": 10656,
+    "truth_impact_pct": 0.918,
+    "escalations": [],
+    "shock_parsed": 0.3,
+    "shock_correct": true,
+    "pred_impact_pct": 0.65,
+    "p05": -5.18,
+    "p95": 6.47,
+    "abs_error_pp": 0.268,
+    "coverage": 0.9012,
+    "hedges_true": {
+      "SBA": 0.6,
+      "CPX": 0.5
+    },
+    "hedges_found": {
+      "SBA": 0.6,
+      "CPX": 0.5
+    },
+    "hedge_recall": 1.0,
+    "hedge_false_positives": [],
+    "numbers_total": 29,
+    "numbers_matched": 29,
+    "citations_total": 12,
+    "citations_valid": 12,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Trim SBA by 10% of the portfolio into cash"
+    ],
+    "rec_turnover_pct": 10.0,
+    "rec_violations": [],
+    "true_impact_after_pct": 1.422,
+    "rec_improves_true_loss": null,
+    "memo": "## Summary\nA 30.0% oil rise is roughly neutral for your portfolio, with an expected impact of 0.65%. The result is a balance between two large holdings: airline SBA loses and energy producer CPX gains. The recommended trim of SBA narrows the downside.\n\n## Risk profile\n- Weights: SBA 30.0%, CPX 30.0%, GRU 20.0%, CDH 20.0%.\n- Annual volatility is 18.65%, and the one-day value at risk is 2.01%.\n- Maximum drawdown in the history tested is 61.95%.\n- Airlines and Energy are each 30.0% of the portfolio, so oil-sensitive exposure is concentrated.\n\n## Scenario\nOver a 20-day horizon with a 30.0% oil rise, the expected impact is 0.65%. The range runs from -5.18% (p05) to 6.47% (p95).\n\nContributions:\n- CPX: 2.08%\n- SBA: -1.592%\n- GRU: 0.16%\n- CDH: 0.046%\n\nSBA's fuel costs hurt it, even though it hedged 60.0% of its fuel [SBA-10K-2025#s1]. Fuel is one of its largest operating expenses, and it may not be able to pass higher costs on to customers [SBA-10K-2025#s0]. CPX benefits from higher prices, but 50.0% of its production is hedged and hedged volumes do not gain above the swap price [CPX-10K-2025#s1]. GRU and CDH do not see commodity prices as a primary driver and use no commodity derivatives [GRU-10K-2025#s0] [CDH-10K-2025#s0].\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): -0.42%\n- Synthetic market sell-off (Sep-Oct 2023): -19.46%\n- Synthetic oil slump (Jun 2025): 1.67%\n\nThe sell-off is the largest loss. A persistent oil shock could also tighten financial conditions and weigh on equities broadly [MACRO-CENTRAL-BANK-2026#s0].\n\n## Recommendation\nThe system recommends one action: **Trim SBA by 10% of the portfolio into cash**. Turnover is 10.0%. Your do-not-sell constraint on CPX is respected.\n\nEffect:\n- Expected oil-shock impact rises to 1.18%.\n- The range becomes -3.68% (p05) to 6.03% (p95).\n- One-day value at risk falls to 1.72%.\n\n## Evidence\n- SBA hedging and fuel risk: [SBA-10K-2025#s1], [SBA-10K-2025#s0]\n- CPX hedging: [CPX-10K-2025#s1]\n- GRU and CDH: [GRU-10K-2025#s1], [CDH-10K-2025#s1]\n- Macro context: [MACRO-CENTRAL-BANK-2026#s0]\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P6",
+    "status": "delivered",
+    "seconds": 48.8,
+    "llm_calls": 10,
+    "input_tokens": 15674,
+    "output_tokens": 8020,
+    "truth_impact_pct": 0.25,
+    "escalations": [],
+    "shock_parsed": 0.2,
+    "shock_correct": true,
+    "pred_impact_pct": 0.23,
+    "p05": -4.98,
+    "p95": 5.41,
+    "abs_error_pp": 0.02,
+    "coverage": 0.8972,
+    "hedges_true": {},
+    "hedges_found": {},
+    "hedge_recall": null,
+    "hedge_false_positives": [],
+    "numbers_total": 27,
+    "numbers_matched": 27,
+    "citations_total": 20,
+    "citations_valid": 20,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Trim LMD by 10% of the portfolio into cash"
+    ],
+    "rec_turnover_pct": 10.0,
+    "rec_violations": [],
+    "true_impact_after_pct": 0.21,
+    "rec_improves_true_loss": null,
+    "memo": "## Summary\nAn oil rise of 20.0% looks roughly neutral for this portfolio. The expected impact is 0.23%, with a range of -4.98% to 5.41%. The bigger risks are concentration and a broad market sell-off, not oil.\n\n## Risk profile\n- Weights: QSY 30.0%, LMD 25.0%, CDH 20.0%, GRU 25.0%.\n- Annual volatility is 18.46%. Daily value at risk (VaR) is 1.86%. Maximum drawdown is 61.44%.\n- Technology is the largest sector at 55.0%. The others are Utilities at 25.0% and Health Care at 20.0%.\n- None of the four companies hedges with commodity derivatives [QSY-10K-2025#s1] [LMD-10K-2025#s1] [CDH-10K-2025#s1] [GRU-10K-2025#s1]. Each says energy is not a major cost and commodity prices are not a primary driver of its results [QSY-10K-2025#s0] [LMD-10K-2025#s0] [CDH-10K-2025#s0] [GRU-10K-2025#s0].\n\n## Scenario\nIn the oil-up scenario, the expected portfolio impact is 0.23%. The plausible range runs from -4.98% (p05) to 5.41% (p95). The range is much wider than the expected value, so the result could go either way.\n\nIndirect effects matter too. Higher oil can squeeze household budgets and weigh on discretionary spending [MACRO-ENERGY-NOTE-2025#s0]. A persistent shock can also tighten financial conditions and pressure equity valuations broadly [MACRO-CENTRAL-BANK-2026#s0].\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): 2.07%.\n- Synthetic oil slump (Jun 2025): -2.08%.\n- Synthetic market sell-off (Sep-Oct 2023): -22.17%.\n\nThe sell-off is by far the most damaging test.\n\n## Recommendation\nThe system recommends one action: trim LMD by 10.0% of the portfolio into cash. Turnover is 10.0%.\n\nEffects after the trim:\n- Expected scenario impact: 0.21%.\n- Scenario range: -4.42% (p05) to 4.86% (p95).\n- Daily VaR: 1.68%, down from 1.86%.\n\nThe trade slightly narrows the downside and the range, at a small cost in expected impact.\n\n## Evidence\n- Commodity risk and hedging: [QSY-10K-2025#s0], [QSY-10K-2025#s1], [LMD-10K-2025#s0], [LMD-10K-2025#s1], [CDH-10K-2025#s0], [CDH-10K-2025#s1], [GRU-10K-2025#s0], [GRU-10K-2025#s1].\n- Macro context: [MACRO-ENERGY-NOTE-2025#s0], [MACRO-CENTRAL-BANK-2026#s0].\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P7",
+    "status": "needs_review",
+    "seconds": 46.24,
+    "llm_calls": 8,
+    "input_tokens": 29205,
+    "output_tokens": 8108,
+    "truth_impact_pct": -0.325,
+    "escalations": [
+      {
+        "category": "low_confidence",
+        "reason": "no plan passed the constraints and scoring; recommending no change",
+        "evidence": null
+      }
+    ],
+    "shock_parsed": 0.4,
+    "shock_correct": true,
+    "pred_impact_pct": -0.36,
+    "p05": -4.6,
+    "p95": 3.92,
+    "abs_error_pp": 0.035,
+    "coverage": 0.9128,
+    "hedges_true": {
+      "CPX": 0.5,
+      "SBA": 0.6
+    },
+    "hedges_found": {
+      "CPX": 0.5,
+      "SBA": 0.6
+    },
+    "hedge_recall": 1.0,
+    "hedge_false_positives": [],
+    "numbers_total": 24,
+    "numbers_matched": 24,
+    "citations_total": 14,
+    "citations_valid": 14,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "memo": "## Summary\nA 40.0% oil rise over 20 days has an expected portfolio impact of -0.36%, with a range of -4.6% (p05) to 3.92% (p95). Airline exposure is the main drag, and energy holdings offset part of it.\n\n## Risk profile\n- Annual volatility is 15.62%, one-day value at risk is 1.64%, and maximum drawdown is 54.8%.\n- Your largest sectors are Energy and Airlines, at 23.33% each. Cash is 20.0%.\n- Look-through fund overlap: MDA 21.67%, ICI 21.67%, NFE 11.67%, CPX 11.67%.\n- Meridian Air (MDA) does not hedge fuel, so higher oil flows straight into its costs [MDA-10K-2025#s1]. Its filing also says competition may limit its ability to pass costs on to customers [MDA-10K-2025#s0].\n\n## Scenario\n- Expected impact: -0.36%. Range: -4.6% to 3.92%.\n- MDA is the biggest detractor at -3.454%.\n- NFE adds 2.454%. It does not hedge, so it benefits fully from higher prices [NFE-10K-2025#s1].\n- CPX adds 1.078%. About 50.0% of its production is hedged, which limits some upside [CPX-10K-2025#s1].\n- SkyBridge (SBA) has hedged about 60.0% of its fuel, which reduces but does not eliminate the hit [SBA-10K-2025#s1].\n- Higher fuel prices can also weigh on discretionary spending [MACRO-ENERGY-NOTE-2025#s0] and on broad equity valuations if the shock persists [MACRO-CENTRAL-BANK-2026#s0].\n\n## Stress tests\n- Synthetic oil spike: 2.07%.\n- Synthetic oil slump: 2.34%.\n- Synthetic market sell-off: -15.94%. This is the largest loss of the three, so broad market risk matters more than oil alone.\n\n## Recommendation\nNo change passed the system's constraints and scoring, so it recommends no trades. MDA is also on the do-not-sell list. The portfolio's oil exposure is partly self-offsetting: the energy gains offset much of the airline loss in the expected case, but the downside range remains.\n\n## Evidence\nFiling passages cited: [MDA-10K-2025#s1], [MDA-10K-2025#s0], [NFE-10K-2025#s1], [CPX-10K-2025#s1], [SBA-10K-2025#s1], [MACRO-ENERGY-NOTE-2025#s0], [MACRO-CENTRAL-BANK-2026#s0].\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P8",
+    "status": "delivered",
+    "seconds": 60.07,
+    "llm_calls": 10,
+    "input_tokens": 22069,
+    "output_tokens": 9768,
+    "truth_impact_pct": -4.247,
+    "escalations": [],
+    "shock_parsed": 0.3,
+    "shock_correct": true,
+    "pred_impact_pct": -4.2,
+    "p05": -9.63,
+    "p95": 1.14,
+    "abs_error_pp": 0.047,
+    "coverage": 0.9008,
+    "hedges_true": {
+      "SBA": 0.6
+    },
+    "hedges_found": {
+      "SBA": 0.6
+    },
+    "hedge_recall": 1.0,
+    "hedge_false_positives": [],
+    "numbers_total": 28,
+    "numbers_matched": 28,
+    "citations_total": 10,
+    "citations_valid": 10,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Move 10% of the portfolio from HRT to NRG"
+    ],
+    "rec_turnover_pct": 10.0,
+    "rec_violations": [],
+    "true_impact_after_pct": -2.687,
+    "rec_improves_true_loss": true,
+    "memo": "## Summary\nA 30.0% oil rise is expected to cost the portfolio about -4.2% over 20 days. The plausible range runs from -9.63% to 1.14%. Since you can't sell either airline, the system's one suggested change involves only Harbor Retail (HRT), which is not an airline.\n\n## Risk profile\n- Annual volatility is 19.19%, and the one-day value at risk is 2.19%.\n- Maximum drawdown in the history tested is 63.04%.\n- Airlines are the largest sector at 40.0%: SBA at 20.0% and MDA at 20.0%.\n- LOW and HRT are 30.0% each.\n- SkyBridge (SBA) has hedged about 60.0% of expected fuel use, which reduces but does not remove oil exposure [SBA-10K-2025#s1]. Fuel is one of its largest costs [SBA-10K-2025#s0].\n- Meridian (MDA) does not hedge fuel [MDA-10K-2025#s1].\n- Harbor Retail is hurt by higher gasoline prices, which squeeze shoppers, and by higher freight costs [HRT-10K-2025#s0].\n\n## Scenario\nOil +30.0% over 20 days:\n- Expected impact: -4.2%.\n- Range: p05 of -9.63% to p95 of 1.14%.\n- Largest drags: MDA at -2.391%, SBA at -1.061% and HRT at -0.853%.\n\nPast oil spikes have also weakened discretionary spending [MACRO-ENERGY-NOTE-2025#s0].\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): -4.65%.\n- Synthetic market sell-off (Sep-Oct 2023): -22.89%.\n- Synthetic oil slump (Jun 2025): 7.28%.\n\n## Recommendation\nThe system suggests one action: move 10.0% of the portfolio from HRT to NRG. Turnover is 10.0%, and SBA and MDA are untouched.\n\nEffect on the oil scenario:\n- Expected impact improves to -2.43%.\n- Range becomes p05 of -7.4% to p95 of 2.45%.\n- One-day value at risk falls to 2.07%.\n\nThe evidence provided has no filing for NRG, so check its fuel and energy exposure yourself before acting.\n\n## Evidence\n- SBA hedge: [SBA-10K-2025#s1]\n- SBA fuel risk: [SBA-10K-2025#s0]\n- MDA no hedge: [MDA-10K-2025#s1]\n- HRT energy sensitivity: [HRT-10K-2025#s0]\n- Household spending and oil: [MACRO-ENERGY-NOTE-2025#s0]\n\nEducational risk analysis on synthetic data, not investment advice."
+  }
+]

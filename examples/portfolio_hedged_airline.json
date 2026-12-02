@@ -1,0 +1,14 @@
+{
+  "name": "Hedged airline + producer (synthetic)",
+  "holdings": {
+    "SBA": 11625.2485,
+    "CPX": 5717.0081,
+    "GRU": 3135.5334,
+    "CDH": 3849.4407
+  },
+  "constraints": {
+    "do_not_sell": [
+      "CPX"
+    ]
+  }
+}

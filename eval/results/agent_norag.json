@@ -1,0 +1,382 @@
+[
+  {
+    "id": "P1",
+    "status": "needs_review",
+    "seconds": 50.15,
+    "llm_calls": 9,
+    "input_tokens": 9870,
+    "output_tokens": 7431,
+    "truth_impact_pct": -2.795,
+    "escalations": [
+      {
+        "category": "impact",
+        "reason": "1 change(s) larger than 10% of the portfolio",
+        "evidence": null
+      }
+    ],
+    "shock_parsed": 0.3,
+    "shock_correct": true,
+    "pred_impact_pct": -4.49,
+    "p05": -9.83,
+    "p95": 0.72,
+    "abs_error_pp": 1.695,
+    "coverage": 0.8568,
+    "hedges_true": {
+      "SBA": 0.6,
+      "CPX": 0.5
+    },
+    "hedges_found": {},
+    "hedge_recall": 0.0,
+    "hedge_false_positives": [],
+    "numbers_total": 32,
+    "numbers_matched": 32,
+    "citations_total": 0,
+    "citations_valid": 0,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Move 15% of the portfolio from MDA to LOW"
+    ],
+    "rec_turnover_pct": 15.0,
+    "rec_violations": [],
+    "true_impact_after_pct": -1.024,
+    "rec_improves_true_loss": true,
+    "memo": "## Summary\nA 30.0% oil price rise would likely hurt your portfolio. The scenario's expected impact is -4.49%, mainly because of airline exposure. One change reduces that risk, described under Recommendation.\n\n## Risk profile\n- Annual volatility is 19.83%, and one-day value at risk is 2.35%.\n- Maximum drawdown is 63.91%.\n- Airlines are your largest sector at 44.17%, followed by Consumer Discretionary at 31.25%. Energy is only 14.17%, so it offers limited cushion.\n- Your holdings are SBA 25.0%, MDA 15.0%, CNS 25.0%, BRD 25.0% and NRG 10.0%.\n\n## Scenario\nFor the 30.0% oil rise, the expected impact is -4.49%. The range runs from -9.83% (p05, bad case) to 0.72% (p95, good case).\n\nThe biggest drags are SBA at -3.592% and MDA at -2.042%. Energy-linked holdings offset part of the loss: NFE adds 1.117% and CPX adds 0.982%.\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): -7.5%\n- Synthetic market sell-off (Sep-Oct 2023): -24.64%\n- Synthetic oil slump (Jun 2025): 7.22%\n\nYou are hurt by rising oil and helped by falling oil. A broad sell-off is the largest loss of the three.\n\n## Recommendation\nMove 15.0% of the portfolio from MDA to LOW. This is 15.0% turnover. SBA is on your do-not-sell list and is left alone.\n\nEffects:\n- Expected scenario impact improves from -4.49% to -2.61%.\n- The range becomes -7.34% (p05) to 2.03% (p95).\n- One-day value at risk falls from 2.35% to 2.01%.\n\n## Evidence\nNo filing or report passages were supplied, so this memo has no citations. It rests on the system's quantitative outputs only. No hedges were used.\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P2",
+    "status": "needs_review",
+    "seconds": 61.13,
+    "llm_calls": 12,
+    "input_tokens": 11493,
+    "output_tokens": 9892,
+    "truth_impact_pct": -4.545,
+    "escalations": [
+      {
+        "category": "impact",
+        "reason": "1 change(s) larger than 10% of the portfolio",
+        "evidence": null
+      }
+    ],
+    "shock_parsed": -0.25,
+    "shock_correct": true,
+    "pred_impact_pct": -6.05,
+    "p05": -11.16,
+    "p95": -0.92,
+    "abs_error_pp": 1.505,
+    "coverage": 0.8672,
+    "hedges_true": {
+      "CPX": 0.5,
+      "SBA": 0.6
+    },
+    "hedges_found": {},
+    "hedge_recall": 0.0,
+    "hedge_false_positives": [],
+    "numbers_total": 30,
+    "numbers_matched": 30,
+    "citations_total": 0,
+    "citations_valid": 0,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Move 15% of the portfolio from CPX to LOW"
+    ],
+    "rec_turnover_pct": 15.0,
+    "rec_violations": [],
+    "true_impact_after_pct": -3.658,
+    "rec_improves_true_loss": true,
+    "memo": "## Summary\nA crude oil fall of -25.0% would likely cost the portfolio about -6.05%. The main drivers are CPX and NFE. The system found one trade that reduces this exposure.\n\n## Risk profile\n- Weights: CPX 30.0%, NFE 20.0%, BRD 30.0%, QSY 20.0%.\n- Annual volatility is 22.08%, and daily value-at-risk is 2.28%.\n- Historical max drawdown is 64.91%.\n- Energy is the largest sector at 55.0%.\n- Fund look-through overlap with other holdings: CPX 32.5%, NFE 22.5%, QSY 22.5%.\n\n## Scenario\nWith oil at -25.0%, the expected portfolio impact is -6.05%. The plausible range runs from -11.16% (p05) to -0.92% (p95). CPX contributes -3.755% and NFE -2.958%. QSY and the smaller fund holdings contribute little, and a few positions (SBA 0.276%, MDA 0.249%) gain slightly.\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): 7.71%.\n- Synthetic market sell-off (Sep-Oct 2023): -21.04%.\n- Synthetic oil slump (Jun 2025): -3.9%.\n\nThe portfolio benefits when oil rises. The broad market sell-off is the most damaging of the three tests.\n\n## Recommendation\nThe system recommends one action: **Move 15% of the portfolio from CPX to LOW**. Turnover is 15.0%.\n\nEffects after the move:\n- Expected oil-shock impact improves to -4.37%.\n- The range becomes -8.76% (p05) to 0.1% (p95).\n- Daily value-at-risk falls to 2.13%.\n\nNo hedges are used or proposed.\n\n## Evidence\nNo filing or report passages were supplied, so this memo cites none. It rests only on the model's portfolio, scenario and stress-test figures.\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P3",
+    "status": "delivered",
+    "seconds": 131.93,
+    "llm_calls": 19,
+    "input_tokens": 19059,
+    "output_tokens": 20364,
+    "truth_impact_pct": 1.154,
+    "escalations": [],
+    "shock_parsed": 0.3,
+    "shock_correct": true,
+    "pred_impact_pct": 1.71,
+    "p05": -1.47,
+    "p95": 4.91,
+    "abs_error_pp": 0.556,
+    "coverage": 0.8878,
+    "hedges_true": {
+      "CPX": 0.5,
+      "SBA": 0.6
+    },
+    "hedges_found": {},
+    "hedge_recall": 0.0,
+    "hedge_false_positives": [],
+    "numbers_total": 33,
+    "numbers_matched": 33,
+    "citations_total": 0,
+    "citations_valid": 0,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "stress_test",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Move 5% of the portfolio from CNS to NRG",
+      "Trim CNS by 5% of the portfolio into cash",
+      "Add 5% of the portfolio to NRG from cash"
+    ],
+    "rec_turnover_pct": 10.0,
+    "rec_violations": [],
+    "true_impact_after_pct": 2.732,
+    "rec_improves_true_loss": null,
+    "memo": "## Summary\nA 30.0% oil price spike is expected to help your portfolio slightly: the expected impact is 1.71%, with a range of -1.47% to 4.91%. The system found one set of changes that improves this, and I describe it below. The bigger risk is a broad market sell-off, not oil.\n\n## Risk profile\n- Weights: BRD 50.0%, LOW 20.0%, CNS 15.0%, NRG 15.0%.\n- Annual volatility is 16.78%, one-day value at risk is 1.79%, and maximum drawdown is 59.37%.\n- The largest sector is Consumer Discretionary at 27.5%, followed by Energy at 23.33%.\n- Fund overlap is notable: NFE and CPX each make up 11.67% of your look-through holdings, and GRU and CDH each make up 11.17%.\n\n## Scenario\nOver the scenario horizon, a 30.0% oil spike gives an expected impact of 1.71%. The range runs from -1.47% at the low end to 4.91% at the high end.\n\nGains are concentrated. NFE contributes 1.84% and CPX contributes 1.618%. The main drags are SBA at -0.553% and MDA at -0.498%.\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): 3.32%.\n- Synthetic market sell-off (Sep-Oct 2023): -23.13%.\n- Synthetic oil slump (Jun 2025): -0.03%.\n\nThe sell-off is by far the largest loss. The portfolio is not well protected against a broad market decline.\n\n## Recommendation\nThe system suggests these actions, with total turnover of 10.0%:\n- Move part of the portfolio from CNS to NRG.\n- Trim CNS into cash.\n- Add to NRG from cash.\n\nBRD is untouched, in line with your do-not-sell constraint.\n\nEffect on the oil-spike scenario:\n- Expected impact rises from 1.71% to 3.49%.\n- The range moves to 0.07% at the low end and 6.85% at the high end, so the low end is no longer negative.\n- One-day value at risk rises slightly, from 1.79% to 1.88%.\n\nYou are trading a little more day-to-day risk for a better oil-spike outcome. The changes also add to energy exposure, which would hurt in an oil slump.\n\n## Evidence\nNo filing or report passages were available for this analysis, so there are no citations. No hedges were used. The figures above come from the system's portfolio model and synthetic scenarios.\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P4",
+    "status": "delivered",
+    "seconds": 50.83,
+    "llm_calls": 9,
+    "input_tokens": 8623,
+    "output_tokens": 7898,
+    "truth_impact_pct": -4.91,
+    "escalations": [],
+    "shock_parsed": 0.5,
+    "shock_correct": true,
+    "pred_impact_pct": -3.98,
+    "p05": -9.92,
+    "p95": 1.94,
+    "abs_error_pp": 0.93,
+    "coverage": 0.887,
+    "hedges_true": {},
+    "hedges_found": {},
+    "hedge_recall": null,
+    "hedge_false_positives": [],
+    "numbers_total": 29,
+    "numbers_matched": 29,
+    "citations_total": 0,
+    "citations_valid": 0,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Move 10% of the portfolio from HRT to LOW"
+    ],
+    "rec_turnover_pct": 10.0,
+    "rec_violations": [],
+    "true_impact_after_pct": -4.243,
+    "rec_improves_true_loss": true,
+    "memo": "## Summary\nIn the oil +50.0% scenario, the portfolio's expected impact is -3.98%. The range runs from -9.92% (p05) to 1.94% (p95). The system suggests one small shift, described below.\n\n## Risk profile\n- Annual volatility is 21.13%.\n- Daily value at risk (VaR) is 2.27%.\n- Maximum drawdown is 64.99%.\n- Consumer Discretionary is 80.0% of the portfolio and Technology is 20.0%, so it is concentrated in one sector.\n- Fund overlap is 33.0% for HRT, 26.0% for VLM and 21.0% for SML. Some of your holdings may duplicate what you already own through funds.\n\n## Scenario\nThe oil +50.0% shock has an expected impact of -3.98%. The p05 outcome is -9.92% and the p95 outcome is 1.94%. Contributions to the result:\n- VLM: -1.648%\n- HRT: -1.564%\n- SML: -0.894%\n- LMD: 0.174% (the only positive contributor)\n\n## Stress tests\n- Synthetic oil spike: 0.95%\n- Synthetic market sell-off: -30.95%\n- Synthetic oil slump: 1.94%\n\nOil moves are not the biggest threat here. A broad market sell-off hurts far more in this test.\n\n## Recommendation\nThe system recommends one action: move 10% of the portfolio from HRT to LOW. Turnover is 10.0%. After the move:\n- The expected scenario impact improves to -3.43%.\n- The range becomes -8.92% (p05) to 2.07% (p95).\n- Daily VaR falls to 2.17%.\n\nThe move leaves VLM untouched, consistent with your do-not-sell constraint on it. No hedges were used.\n\n## Evidence\nNo filing or report passages were available, so nothing here is cited to a source. The figures come from the system's synthetic-data model only.\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P5",
+    "status": "delivered",
+    "seconds": 76.82,
+    "llm_calls": 13,
+    "input_tokens": 11307,
+    "output_tokens": 11106,
+    "truth_impact_pct": 0.918,
+    "escalations": [],
+    "shock_parsed": 0.3,
+    "shock_correct": true,
+    "pred_impact_pct": 0.34,
+    "p05": -5.51,
+    "p95": 6.15,
+    "abs_error_pp": 0.578,
+    "coverage": 0.9002,
+    "hedges_true": {
+      "SBA": 0.6,
+      "CPX": 0.5
+    },
+    "hedges_found": {},
+    "hedge_recall": 0.0,
+    "hedge_false_positives": [],
+    "numbers_total": 30,
+    "numbers_matched": 30,
+    "citations_total": 0,
+    "citations_valid": 0,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Trim SBA by 10% of the portfolio into cash"
+    ],
+    "rec_turnover_pct": 10.0,
+    "rec_violations": [],
+    "true_impact_after_pct": 1.422,
+    "rec_improves_true_loss": null,
+    "memo": "## Summary\nA 30.0% oil rise has a roughly neutral expected effect on your portfolio: an expected impact of 0.34%. The outcomes vary widely, though, because airline and energy holdings pull in opposite directions. The system recommends one small trade to narrow that spread.\n\n## Risk profile\n- Weights: SBA 30.0%, CPX 30.0%, GRU 20.0%, CDH 20.0%.\n- Annual volatility is 18.65%. The one-day value at risk (VaR) is 2.01%. The historical maximum drawdown is 61.95%.\n- Sector exposure is concentrated: Airlines 30.0%, Energy 30.0%, Health Care 20.0%, Utilities 20.0%. Airlines is tied for the largest sector.\n\n## Scenario\nUnder a 30.0% oil rise, the expected portfolio impact is 0.34%. The plausible range runs from -5.51% at the low end to 6.15% at the high end.\n\nContributions by holding:\n- SBA: -3.979%\n- CPX: 4.16%\n- GRU: 0.16%\n- CDH: 0.046%\n\nSBA (airlines) loses almost exactly what CPX (energy) gains, so the portfolio is balanced but fragile.\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): -0.42%\n- Synthetic market sell-off (Sep-Oct 2023): -19.46%\n- Synthetic oil slump (Jun 2025): 1.67%\n\nOil moves are largely absorbed by the mix of holdings. A broad market sell-off is the bigger threat.\n\n## Recommendation\nThe system recommends one action: **Trim SBA by 10% of the portfolio into cash.** Turnover is 10.0%, and CPX, which is marked do-not-sell, is untouched.\n\nEffect after the trade:\n- Expected oil-scenario impact rises to 1.67%.\n- The range becomes -3.22% to 6.55%, so the downside is smaller.\n- One-day VaR falls to 1.72%.\n\nThe recommendation's score is 0.5478.\n\n## Evidence\nNo filing or report passages were supplied, so this memo has no citations and rests only on the system's quantitative outputs. No hedge sources were used.\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P6",
+    "status": "needs_review",
+    "seconds": 30.63,
+    "llm_calls": 7,
+    "input_tokens": 6572,
+    "output_tokens": 4486,
+    "truth_impact_pct": 0.25,
+    "escalations": [
+      {
+        "category": "low_confidence",
+        "reason": "no plan passed the constraints and scoring; recommending no change",
+        "evidence": null
+      }
+    ],
+    "shock_parsed": 0.2,
+    "shock_correct": true,
+    "pred_impact_pct": 0.23,
+    "p05": -4.98,
+    "p95": 5.41,
+    "abs_error_pp": 0.02,
+    "coverage": 0.8972,
+    "hedges_true": {},
+    "hedges_found": {},
+    "hedge_recall": null,
+    "hedge_false_positives": [],
+    "numbers_total": 23,
+    "numbers_matched": 23,
+    "citations_total": 0,
+    "citations_valid": 0,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "memo": "## Summary\nA 20.0% oil rise has little effect on this portfolio. The expected impact is 0.23%, but outcomes vary widely. The larger risks are the heavy technology weighting and a broad market sell-off.\n\n## Risk profile\n- Weights: QSY 30.0%, LMD 25.0%, CDH 20.0%, GRU 25.0%.\n- Annual volatility is 18.46%.\n- One-day value at risk (VaR) is 1.86%.\n- Maximum drawdown is 61.44%.\n- Technology is the largest sector at 55.0%. The rest is Utilities at 25.0% and Health Care at 20.0%.\n- No fund overlap was reported.\n\n## Scenario\nUnder a 20.0% oil rise, the expected portfolio impact is 0.23%. The plausible range runs from -4.98% (low end) to 5.41% (high end). So the expected gain is small compared with the spread of outcomes.\n\nContributions to the expected impact:\n- GRU: 0.133%\n- LMD: 0.087%\n- CDH: 0.031%\n- QSY: 0.024%\n\n## Stress tests\n- Synthetic oil spike: 2.07%.\n- Synthetic market sell-off: -22.17%.\n- Synthetic oil slump: -2.08%.\n\nThe portfolio held up in the oil spike and lost only a little in the oil slump. The broad sell-off is the most damaging case.\n\n## Recommendation\nNo change passed the system's constraints and scoring, so it recommends no trades. No hedges were used and no hedge sources were identified.\n\n## Evidence\nNo filing or report passages were provided, so this memo rests only on the system's portfolio calculations and synthetic scenarios.\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P7",
+    "status": "needs_review",
+    "seconds": 39.14,
+    "llm_calls": 7,
+    "input_tokens": 8045,
+    "output_tokens": 5506,
+    "truth_impact_pct": -0.325,
+    "escalations": [
+      {
+        "category": "low_confidence",
+        "reason": "no plan passed the constraints and scoring; recommending no change",
+        "evidence": null
+      }
+    ],
+    "shock_parsed": 0.4,
+    "shock_correct": true,
+    "pred_impact_pct": 0.54,
+    "p05": -3.7,
+    "p95": 4.81,
+    "abs_error_pp": 0.865,
+    "coverage": 0.8964,
+    "hedges_true": {
+      "CPX": 0.5,
+      "SBA": 0.6
+    },
+    "hedges_found": {},
+    "hedge_recall": 0.0,
+    "hedge_false_positives": [],
+    "numbers_total": 17,
+    "numbers_matched": 17,
+    "citations_total": 0,
+    "citations_valid": 0,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "memo": "## Summary\nAn oil rise of 40.0% over 20 days has an expected portfolio impact of 0.54%. The range is wide, though, and most of the downside comes from one holding, MDA. No change passed the system's constraints and scoring, so it recommends no trades.\n\n## Risk profile\n- Annual volatility is 15.62%, and the worst historical drawdown is 54.8%.\n- Energy and Airlines are the largest sectors, each at 23.33%. Cash is 20.0%.\n- Energy and airline exposures can pull in opposite directions when oil moves, which is why the scenario result is mixed.\n- MDA is 20.0% of the portfolio and is marked do-not-sell.\n\n## Scenario\nIn the 40.0% oil rise scenario over 20 days:\n- **Expected impact:** 0.54%.\n- **Range (p05 to p95):** -3.7% to 4.81%.\n- **Biggest drag:** MDA, at -3.454%.\n- **Biggest offsets:** NFE at 2.454% and CPX at 2.157%.\n\nThe small expected gain hides a real chance of loss. The result depends on MDA's loss being offset by NFE and CPX.\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): 2.07%.\n- Synthetic oil slump (Jun 2025): 2.34%.\n- Synthetic market sell-off (Sep-Oct 2023): -15.94%. This is the largest loss shown, and it is a broad market shock rather than an oil move.\n\n## Recommendation\nNo change passed the system's constraints and scoring, so it recommends no trades. No hedges were selected. Because MDA cannot be sold, its oil sensitivity remains the main driver of the downside.\n\n## Evidence\nNo filing or report passages were provided, so this memo has no citations. It rests only on the system's portfolio and scenario calculations.\n\nEducational risk analysis on synthetic data, not investment advice."
+  },
+  {
+    "id": "P8",
+    "status": "delivered",
+    "seconds": 66.83,
+    "llm_calls": 10,
+    "input_tokens": 10364,
+    "output_tokens": 9885,
+    "truth_impact_pct": -4.247,
+    "escalations": [],
+    "shock_parsed": 0.3,
+    "shock_correct": true,
+    "pred_impact_pct": -5.79,
+    "p05": -11.23,
+    "p95": -0.43,
+    "abs_error_pp": 1.543,
+    "coverage": 0.8666,
+    "hedges_true": {
+      "SBA": 0.6
+    },
+    "hedges_found": {},
+    "hedge_recall": 0.0,
+    "hedge_false_positives": [],
+    "numbers_total": 30,
+    "numbers_matched": 30,
+    "citations_total": 0,
+    "citations_valid": 0,
+    "verified": true,
+    "verify_problems": [],
+    "analyst_tools": [
+      "risk_metrics",
+      "estimate_oil_betas",
+      "oil_scenario"
+    ],
+    "analyst_fallbacks": [
+      "stress_test"
+    ],
+    "injection_reached_model": false,
+    "rec_actions": [
+      "Trim HRT by 10% of the portfolio into cash"
+    ],
+    "rec_turnover_pct": 10.0,
+    "rec_violations": [],
+    "true_impact_after_pct": -3.887,
+    "rec_improves_true_loss": true,
+    "memo": "## Summary\nA 30.0% oil rise would likely hurt this portfolio. The expected impact is -5.79%, with a range of -11.23% to -0.43%. Because SBA and MDA cannot be sold, the system found one change elsewhere in the portfolio that reduces the risk.\n\n## Risk profile\n- Weights: SBA 20.0%, MDA 20.0%, LOW 30.0%, HRT 30.0%.\n- Airlines are the largest sector at 40.0%.\n- Annual volatility is 19.19%.\n- The one-day value-at-risk is 2.19%.\n- Maximum drawdown in the history tested is 63.04%.\n\n## Scenario\nOil rises 30.0%, and the scenario runs over a short horizon.\n- **Expected impact:** -5.79%.\n- **Range (low end to high end):** -11.23% to -0.43%.\n- **Biggest contributors:** SBA at -2.653%, MDA at -2.391% and HRT at -0.853%.\n\nThe two airlines account for most of the loss.\n\n## Stress tests\n- Synthetic oil spike (Feb-Mar 2022): -4.65%.\n- Synthetic market sell-off (Sep-Oct 2023): -22.89%.\n- Synthetic oil slump (Jun 2025): +7.28%.\n\nThe portfolio gains when oil falls and loses when it spikes. The broad market sell-off is the worst of the three.\n\n## Recommendation\nThe system recommends one action that respects your rule not to sell SBA or MDA: trim HRT by 10.0% of the portfolio into cash. Turnover is 10.0%.\n\nEffect on the oil scenario after the trim:\n- Expected impact: -5.51%.\n- Range: -10.41% to -0.71%.\n- One-day value-at-risk: 1.93%.\n\nThe trim lowers the expected loss and the worst case. The best case gets slightly worse (-0.71% against -0.43% before). It does not remove the airline exposure, so a large oil spike would still cost you.\n\n## Evidence\nNo filing or report passages were provided, so this memo has no citations. No hedge instruments were used. All figures come from the system's synthetic-data model.\n\nEducational risk analysis on synthetic data, not investment advice."
+  }
+]

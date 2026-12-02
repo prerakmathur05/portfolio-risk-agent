@@ -1,0 +1,10 @@
+{
+  "name": "Energy producers (synthetic)",
+  "holdings": {
+    "CPX": 5717.0081,
+    "NFE": 2878.5635,
+    "BRD": 5626.0795,
+    "QSY": 5641.3193
+  },
+  "constraints": {}
+}

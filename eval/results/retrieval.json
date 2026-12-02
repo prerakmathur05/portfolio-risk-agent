@@ -1,0 +1,794 @@
+{
+  "summary": {
+    "filtered": {
+      "queries": 24,
+      "recall_at_4": 1.0,
+      "precision_at_1": 0.5,
+      "top1_wrong_company_rate": 0.0,
+      "top1_stale_rate": 0.0
+    },
+    "unfiltered": {
+      "queries": 24,
+      "recall_at_4": 0.333,
+      "precision_at_1": 0.167,
+      "top1_wrong_company_rate": 0.708,
+      "top1_stale_rate": 0.125
+    },
+    "injection": {
+      "flagged_chunks": [
+        "MDA-10K-2025#s5"
+      ],
+      "flagged_when_retrieved": true
+    }
+  },
+  "rows": [
+    {
+      "ticker": "NFE",
+      "query": "Northfield Energy crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "NFE-10K-2025#s1",
+      "top4": [
+        "NFE-10K-2025#s1",
+        "NFE-10K-2025#s0",
+        "NFE-10K-2025#s2",
+        "NFE-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "NFE",
+      "query": "Northfield Energy crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "NFE-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "NFE-10K-2024#s1",
+        "NFE-10K-2025#s1"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "NFE",
+      "query": "Does Northfield Energy use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "NFE-10K-2025#s1",
+      "top4": [
+        "NFE-10K-2025#s1",
+        "NFE-10K-2025#s0",
+        "NFE-10K-2025#s4",
+        "NFE-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "NFE",
+      "query": "Does Northfield Energy use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "NFE-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1",
+        "SML-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "CPX",
+      "query": "Coastal Petroleum crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "CPX-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2025#s0",
+        "CPX-10K-2025#s2",
+        "CPX-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "CPX",
+      "query": "Coastal Petroleum crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "CPX-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2025#s1",
+        "NFE-10K-2024#s1"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "CPX",
+      "query": "Does Coastal Petroleum use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "CPX-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s0",
+        "CPX-10K-2025#s1",
+        "CPX-10K-2025#s4",
+        "CPX-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "CPX",
+      "query": "Does Coastal Petroleum use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "CPX-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1",
+        "SML-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "SBA",
+      "query": "SkyBridge Airlines crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "SBA-10K-2025#s1",
+      "top4": [
+        "SBA-10K-2025#s1",
+        "SBA-10K-2025#s0",
+        "SBA-10K-2025#s2",
+        "SBA-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "SBA",
+      "query": "SkyBridge Airlines crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "SBA-10K-2025#s1",
+      "top4": [
+        "SBA-10K-2025#s1",
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2024#s1"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "SBA",
+      "query": "Does SkyBridge Airlines use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "SBA-10K-2025#s1",
+      "top4": [
+        "SBA-10K-2025#s0",
+        "SBA-10K-2025#s4",
+        "SBA-10K-2025#s2",
+        "SBA-10K-2025#s1"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "SBA",
+      "query": "Does SkyBridge Airlines use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "SBA-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1",
+        "SML-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "MDA",
+      "query": "Meridian Air crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "MDA-10K-2025#s1",
+      "top4": [
+        "MDA-10K-2025#s1",
+        "MDA-10K-2025#s0",
+        "MDA-10K-2025#s2",
+        "MDA-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "MDA",
+      "query": "Meridian Air crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "MDA-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "MDA-10K-2024#s1",
+        "MDA-10K-2025#s1"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "MDA",
+      "query": "Does Meridian Air use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "MDA-10K-2025#s1",
+      "top4": [
+        "MDA-10K-2025#s1",
+        "MDA-10K-2025#s0",
+        "MDA-10K-2025#s4",
+        "MDA-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "MDA",
+      "query": "Does Meridian Air use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "MDA-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1",
+        "SML-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "HRT",
+      "query": "Harbor Retail crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "HRT-10K-2025#s1",
+      "top4": [
+        "HRT-10K-2025#s1",
+        "HRT-10K-2025#s0",
+        "HRT-10K-2025#s2",
+        "HRT-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "HRT",
+      "query": "Harbor Retail crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "HRT-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2025#s1",
+        "NFE-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "HRT",
+      "query": "Does Harbor Retail use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "HRT-10K-2025#s1",
+      "top4": [
+        "HRT-10K-2025#s1",
+        "HRT-10K-2025#s0",
+        "HRT-10K-2025#s4",
+        "HRT-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "HRT",
+      "query": "Does Harbor Retail use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "HRT-10K-2025#s1",
+      "top4": [
+        "HRT-10K-2024#s1",
+        "HRT-10K-2025#s1",
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": true
+    },
+    {
+      "ticker": "VLM",
+      "query": "Velo Motors crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "VLM-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2025#s1",
+        "VLM-10K-2025#s0",
+        "VLM-10K-2025#s2",
+        "VLM-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "VLM",
+      "query": "Velo Motors crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "VLM-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2025#s1",
+        "NFE-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "VLM",
+      "query": "Does Velo Motors use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "VLM-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2025#s1",
+        "VLM-10K-2025#s0",
+        "VLM-10K-2025#s4",
+        "VLM-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "VLM",
+      "query": "Does Velo Motors use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "VLM-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1",
+        "SML-10K-2024#s1"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": true
+    },
+    {
+      "ticker": "SML",
+      "query": "Summit Leisure crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "SML-10K-2025#s1",
+      "top4": [
+        "SML-10K-2025#s1",
+        "SML-10K-2025#s0",
+        "SML-10K-2025#s2",
+        "SML-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "SML",
+      "query": "Summit Leisure crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "SML-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2025#s1",
+        "NFE-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "SML",
+      "query": "Does Summit Leisure use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "SML-10K-2025#s1",
+      "top4": [
+        "SML-10K-2025#s1",
+        "SML-10K-2025#s0",
+        "SML-10K-2025#s4",
+        "SML-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "SML",
+      "query": "Does Summit Leisure use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "SML-10K-2025#s1",
+      "top4": [
+        "SML-10K-2024#s1",
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": true
+    },
+    {
+      "ticker": "QSY",
+      "query": "Quanta Systems crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "QSY-10K-2025#s1",
+      "top4": [
+        "QSY-10K-2025#s0",
+        "QSY-10K-2025#s1",
+        "QSY-10K-2025#s2",
+        "QSY-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "QSY",
+      "query": "Quanta Systems crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "QSY-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2025#s1",
+        "NFE-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "QSY",
+      "query": "Does Quanta Systems use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "QSY-10K-2025#s1",
+      "top4": [
+        "QSY-10K-2025#s0",
+        "QSY-10K-2025#s1",
+        "QSY-10K-2025#s4",
+        "QSY-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "QSY",
+      "query": "Does Quanta Systems use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "QSY-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1",
+        "SML-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "LMD",
+      "query": "Lumen Data crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "LMD-10K-2025#s1",
+      "top4": [
+        "LMD-10K-2025#s0",
+        "LMD-10K-2025#s1",
+        "LMD-10K-2025#s2",
+        "LMD-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "LMD",
+      "query": "Lumen Data crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "LMD-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2025#s1",
+        "NFE-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "LMD",
+      "query": "Does Lumen Data use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "LMD-10K-2025#s1",
+      "top4": [
+        "LMD-10K-2025#s0",
+        "LMD-10K-2025#s1",
+        "LMD-10K-2025#s4",
+        "LMD-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "LMD",
+      "query": "Does Lumen Data use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "LMD-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1",
+        "SML-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "GRU",
+      "query": "Granite Utilities crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "GRU-10K-2025#s1",
+      "top4": [
+        "GRU-10K-2025#s0",
+        "GRU-10K-2025#s1",
+        "GRU-10K-2025#s2",
+        "GRU-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "GRU",
+      "query": "Granite Utilities crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "GRU-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2025#s1",
+        "NFE-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "GRU",
+      "query": "Does Granite Utilities use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "GRU-10K-2025#s1",
+      "top4": [
+        "GRU-10K-2025#s0",
+        "GRU-10K-2025#s1",
+        "GRU-10K-2025#s4",
+        "GRU-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "GRU",
+      "query": "Does Granite Utilities use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "GRU-10K-2025#s1",
+      "top4": [
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1",
+        "SML-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "ICI",
+      "query": "Ironclad Industrial crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "ICI-10K-2025#s1",
+      "top4": [
+        "ICI-10K-2025#s0",
+        "ICI-10K-2025#s1",
+        "ICI-10K-2025#s2",
+        "ICI-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "ICI",
+      "query": "Ironclad Industrial crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "ICI-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2025#s1",
+        "NFE-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "ICI",
+      "query": "Does Ironclad Industrial use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "ICI-10K-2025#s1",
+      "top4": [
+        "ICI-10K-2025#s0",
+        "ICI-10K-2025#s1",
+        "ICI-10K-2025#s4",
+        "ICI-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "ICI",
+      "query": "Does Ironclad Industrial use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "ICI-10K-2025#s1",
+      "top4": [
+        "ICI-10K-2025#s1",
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1",
+        "HRT-10K-2024#s1"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "CDH",
+      "query": "Cedar Health crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "filtered",
+      "gold": "CDH-10K-2025#s1",
+      "top4": [
+        "CDH-10K-2025#s0",
+        "CDH-10K-2025#s1",
+        "CDH-10K-2025#s2",
+        "CDH-10K-2025#s4"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "CDH",
+      "query": "Cedar Health crude oil or fuel price hedging: share of expected consumption or production hedged",
+      "mode": "unfiltered",
+      "gold": "CDH-10K-2025#s1",
+      "top4": [
+        "CPX-10K-2025#s1",
+        "CPX-10K-2024#s1",
+        "SBA-10K-2025#s1",
+        "NFE-10K-2024#s1"
+      ],
+      "hit_at_4": false,
+      "hit_at_1": false,
+      "top1_wrong_company": true,
+      "top1_stale": false
+    },
+    {
+      "ticker": "CDH",
+      "query": "Does Cedar Health use derivatives to hedge commodity price risk?",
+      "mode": "filtered",
+      "gold": "CDH-10K-2025#s1",
+      "top4": [
+        "CDH-10K-2025#s0",
+        "CDH-10K-2025#s1",
+        "CDH-10K-2025#s4",
+        "CDH-10K-2025#s2"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": false,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    },
+    {
+      "ticker": "CDH",
+      "query": "Does Cedar Health use derivatives to hedge commodity price risk?",
+      "mode": "unfiltered",
+      "gold": "CDH-10K-2025#s1",
+      "top4": [
+        "CDH-10K-2025#s1",
+        "CDH-10K-2024#s1",
+        "VLM-10K-2024#s1",
+        "VLM-10K-2025#s1"
+      ],
+      "hit_at_4": true,
+      "hit_at_1": true,
+      "top1_wrong_company": false,
+      "top1_stale": false
+    }
+  ]
+}

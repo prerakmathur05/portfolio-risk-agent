@@ -1,0 +1,114 @@
+{
+  "as_of": "2026-10-30",
+  "note": "All companies, funds, prices and documents are synthetic.",
+  "companies": {
+    "NFE": {
+      "name": "Northfield Energy",
+      "sector": "Energy"
+    },
+    "CPX": {
+      "name": "Coastal Petroleum",
+      "sector": "Energy"
+    },
+    "SBA": {
+      "name": "SkyBridge Airlines",
+      "sector": "Airlines"
+    },
+    "MDA": {
+      "name": "Meridian Air",
+      "sector": "Airlines"
+    },
+    "HRT": {
+      "name": "Harbor Retail",
+      "sector": "Consumer Discretionary"
+    },
+    "VLM": {
+      "name": "Velo Motors",
+      "sector": "Consumer Discretionary"
+    },
+    "SML": {
+      "name": "Summit Leisure",
+      "sector": "Consumer Discretionary"
+    },
+    "QSY": {
+      "name": "Quanta Systems",
+      "sector": "Technology"
+    },
+    "LMD": {
+      "name": "Lumen Data",
+      "sector": "Technology"
+    },
+    "GRU": {
+      "name": "Granite Utilities",
+      "sector": "Utilities"
+    },
+    "ICI": {
+      "name": "Ironclad Industrial",
+      "sector": "Industrials"
+    },
+    "CDH": {
+      "name": "Cedar Health",
+      "sector": "Health Care"
+    }
+  },
+  "funds": {
+    "BRD": {
+      "name": "Broad Market Index Fund (synthetic)",
+      "holdings": {
+        "NFE": 0.08333333333333333,
+        "CPX": 0.08333333333333333,
+        "SBA": 0.08333333333333333,
+        "MDA": 0.08333333333333333,
+        "HRT": 0.08333333333333333,
+        "VLM": 0.08333333333333333,
+        "SML": 0.08333333333333333,
+        "QSY": 0.08333333333333333,
+        "LMD": 0.08333333333333333,
+        "GRU": 0.08333333333333333,
+        "ICI": 0.08333333333333333,
+        "CDH": 0.08333333333333333
+      }
+    },
+    "NRG": {
+      "name": "Energy Sector Fund (synthetic)",
+      "holdings": {
+        "NFE": 0.5,
+        "CPX": 0.5
+      }
+    },
+    "CNS": {
+      "name": "Consumer Discretionary Fund (synthetic)",
+      "holdings": {
+        "HRT": 0.4,
+        "VLM": 0.3,
+        "SML": 0.3
+      }
+    },
+    "LOW": {
+      "name": "Low Oil Sensitivity Fund (synthetic)",
+      "holdings": {
+        "GRU": 0.35,
+        "CDH": 0.35,
+        "QSY": 0.15,
+        "LMD": 0.15
+      }
+    }
+  },
+  "episodes": {
+    "oil_spike_2022": {
+      "label": "Synthetic oil spike (Feb-Mar 2022)",
+      "start": "2022-02-21",
+      "days": 20
+    },
+    "market_crash_2023": {
+      "label": "Synthetic market sell-off (Sep-Oct 2023)",
+      "start": "2023-09-01",
+      "days": 22
+    },
+    "oil_slump_2025": {
+      "label": "Synthetic oil slump (Jun 2025)",
+      "start": "2025-06-02",
+      "days": 15
+    }
+  }
+}
